@@ -1,0 +1,8 @@
+{
+  "appId": "com.shadow.duel",
+  "appName": "Shadow Duel",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
